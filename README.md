@@ -2,6 +2,8 @@
 
 **Voice and imagination first.**
 
+You never need a screen or a camera to talk to it.
+
 **Status: Design-stage open-source project. No working device yet.**
 
 Platform 1 is an idea for a screenless pocket device you talk to. I want to go for a walk and think something through without taking my whole digital life with me. Most of all, I want to be defined by who I choose to become, not by what companies want me to buy or what algorithms reward.
