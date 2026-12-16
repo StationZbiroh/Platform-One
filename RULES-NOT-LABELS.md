@@ -24,6 +24,12 @@ As AI does more of our writing and communicating, I want the person using it to 
 
 That matters for what the assistant shares as much as for what it writes. I get to check what leaves the device, who receives it and why. My corrections shouldn’t disappear the next time I ask for help, but saving a preference should never give the assistant permission to send something on my behalf. I want a tool that learns how I mean to communicate rather than making me sound like the system that wrote the draft.
 
+## A GPS that starts with my priorities
+
+Before I leave, I could say, “I need to arrive by three. I don’t need to be early. If there’s a route that uses less fuel and still gets me there on time, show me that one.” I might also ask for fewer interruptions while I’m driving. The assistant would check which priorities matter on this trip rather than always treating the fastest route as the best route.
+
+If I choose to use an outside map service, Platform 1 should ask before sharing the trip details and send only what the service needs for that request, not my whole constitution or archive. The service gets the instruction, not the person. This is a design example, not a working map integration.
+
 ## Make the boundary real
 
 Platform 1 starts with a screenless pocket device and an offline home dock. The pocket device is a courier, not a bridge. It can carry a private document for me to read offline and, separately, share a proposed rule with a community I choose. It must not be able to send the private document to that community or give the community a route back into my home archive. The first demo should show that with dummy files, not ask people to take it on trust.
