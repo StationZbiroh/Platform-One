@@ -51,6 +51,7 @@ The constitution should also set rules for how machines work together. They donâ
 I keep coming back to a Hasidic saying about being yourself rather than letting someone else define you. My version is this: **the assistant can remind me who I want to be. It doesnâ€™t get to tell me who I am.**
 ## Project files
 
+- [The Google Maps Conspiracy](THE-GOOGLE-MAPS-CONSPIRACY.md): a science-fiction story about routing, surveillance and the right to question a decision.
 - [Rules for the machine, not labels for people](RULES-NOT-LABELS.md): an essay on who should control what AI writes, remembers and shares.
 - [Draft device constitution](CONSTITUTION.md)
 - [First offline prototype plan](PROTOTYPE.md)
