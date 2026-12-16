@@ -1,6 +1,6 @@
 # Platform 1: Rules for the machine, not labels for people
 
-I want an AI that can remind me of a rule I chose. I don’t want an AI that turns a piece of my life into a label and decides, on that basis, where I belong or who I get to meet. Those are two very different uses of the same technology.
+I want an AI that can remind me of a rule I chose. I don’t want an AI that turns a piece of my life into a label and decides, on that basis, where I belong or who I get to meet. The point is to take back autonomy, not hand it to a machine. I can give an assistant a task without giving it the right to decide for me.
 
 ## A choice is not a classification
 
@@ -14,6 +14,8 @@ We can talk honestly about the effects of an industry without reducing everyone 
 
 For Platform 1, an AI constitution is a set of rules about what the machine may do, what it must refuse, and what takes precedence when rules conflict. It tells the device, “You can remind me; you can’t secretly record me. You can read the letter I packed; you can’t open the rest of my archive.”
 
+The rules for an AI should respect the democratic and constitutional rights of the person using it, in the country where they live. By an AI constitution, I don’t mean giving the machine constitutional rights of its own. I mean putting limits on the machine so it respects people’s rights and freedoms. A personal or community constitution can guide how an assistant helps people who choose it. It cannot give those people authority over anyone else.
+
 People don’t have to write their rules alone. A religious or secular community could publish a constitution that anyone can read, adopt or adapt. I might take one idea from it and leave another behind. Choosing whose guidance I listen to shouldn’t mean handing over my private history. Nor should a community constitution become a test other people have to pass before they can talk to me.
 
 ## The person stays in charge
@@ -26,4 +28,4 @@ That matters for what the assistant shares as much as for what it writes. I get 
 
 Platform 1 starts with a screenless pocket device and an offline home dock. The pocket device is a courier, not a bridge. It can carry a private document for me to read offline and, separately, share a proposed rule with a community I choose. It must not be able to send the private document to that community or give the community a route back into my home archive. The first demo should show that with dummy files, not ask people to take it on trust.
 
-I don’t think AI invented the urge to put other people in boxes. But we can decide whether to build machines that make it easier. I want Platform 1 to help people govern themselves, not give anyone else a new way to govern them.
+I don’t think AI invented the urge to put other people in boxes. But we can decide whether to build machines that make it easier. The first job of a personal constitution is to help me govern myself, not to give me a way to govern other people. That’s what I want Platform 1 to do: let people use a machine without handing it their autonomy.
